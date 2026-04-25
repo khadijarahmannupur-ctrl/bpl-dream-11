@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 9.8,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 500,
+    "playerImage": "https://i.ibb.co.com/zqZM4z8/kohli231007.jpg"
+  },
+  {
+    "id": 2,
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 9.5,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 600,
+    "playerImage": "https://i.ibb.co.com/Gf6TgRzZ/gettyimages-2155759861-612x612.jpg"
+  },
+  {
+    "id": 3,
+    "playerName": "Joe Root",
+    "playerCountry": "England",
+    "playerType": "Batsman",
+    "rating": 9.3,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 800,
+    "playerImage": "https://i.ibb.co.com/KjNkBSTK/Joe-Root-HIP1487-cropped.jpg"
+  },
+  {
+    "id": 4,
+    "playerName": "Kane Williamson",
+    "playerCountry": "New Zealand",
+    "playerType": "Batsman",
+    "rating": 9.4,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 400,
+    "playerImage": "https://i.ibb.co.com/sJCF03h3/skysports-kane-williamson-cricket-5996798.jpg"
+  },
+  {
+    "id": 5,
+    "playerName": "Steve Smith",
+    "playerCountry": "Australia",
+    "playerType": "Batsman",
+    "rating": 9.6,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "price": 1150000,
+    "playerImage": "https://i.ibb.co.com/tpYHvywk/steve-smith-pictures-plqsoal1luugiyt3.jpg"
+  },
+  {
+    "id": 6,
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playerType": "All-rounder",
+    "rating": 9.2,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 950000,
+    "playerImage": "https://i.ibb.co.com/Cp2y2kZj/skysports-pa-ben-stokes-england-5805019.jpg"
+  },
+  {
+    "id": 7,
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 9.1,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Slow left-arm orthodox",
+    "price": 900000,
+    "playerImage": "https://i.ibb.co.com/xK9vCYx6/sh-1-20241130092258.jpg"
+  },
+  {
+    "id": 8,
+    "playerName": "Jasprit Bumrah",
+    "playerCountry": "India",
+    "playerType": "Bowler",
+    "rating": 9.4,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 980000,
+    "playerImage": "https://i.ibb.co.com/wF5Gbf0c/jasprit-bumrah-india-match-ball-end-innings-440nw-15366607bi.jpg"
+  },
+  {
+    "id": 9,
+    "playerName": "Trent Boult",
+    "playerCountry": "New Zealand",
+    "playerType": "Bowler",
+    "rating": 9.0,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Left-arm fast-medium",
+    "price": 870000,
+    "playerImage": "https://i.ibb.co.com/hR0ZCjTL/130695054-gettyimages-1244310051.jpg"
+  },
+  {
+    "id": 10,
+    "playerName": "Rashid Khan",
+    "playerCountry": "Afghanistan",
+    "playerType": "Bowler",
+    "rating": 9.3,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "price": 920000,
+    "playerImage": "https://i.ibb.co.com/23rrqFYJ/mumbai-gt-s-bowler-rashid-khan-during-the-ipl-1583946.jpg"
+  },
+  {
+    "id": 11,
+    "playerName": "David Warner",
+    "playerCountry": "Australia",
+    "playerType": "Batsman",
+    "rating": 9.2,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "price": 970000,
+    "playerImage": "https://i.ibb.co.com/4ZS2JPGM/skysports-david-warner-australia-5562949.jpg"
+  },
+  {
+    "id": 12,
+    "playerName": "Quinton de Kock",
+    "playerCountry": "South Africa",
+    "playerType": "Wicketkeeper-Batsman",
+    "rating": 9.1,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "None",
+    "price": 890000,
+    "playerImage": "https://i.ibb.co.com/N23WvPq8/Quinton-de-Kock-AP.jpg"
+  }
+]
